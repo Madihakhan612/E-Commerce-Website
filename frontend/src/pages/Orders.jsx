@@ -1,0 +1,4 @@
+import {ArrowRight,ArrowUpRight,PackageCheck,ShieldCheck,ShoppingBag,Star,Search,UserRound,Menu} from 'lucide-react';
+import React,{useState,useContext} from 'react';import {Link,NavLink,Navigate,useLocation,useNavigate,useParams,useSearchParams} from 'react-router-dom';import {api,msg,money,date,ctx,useLoad,State,Heading,Field,formData,useAction,ErrorLine} from '../shared.jsx';import Card from '../components/Card.jsx';import CategoryGrid from '../components/CategoryGrid.jsx';import Collection from '../components/Collection.jsx';import Pager from '../components/Pager.jsx';import Summary from '../components/Summary.jsx';import OrderRows from '../components/OrderRows.jsx';import OrderBody from '../components/OrderBody.jsx';
+function Orders(){const out=useLoad('/orders');return <><Heading tag="YOUR SHOPEASE" title="My orders"/><State {...out}>{d=><OrderRows items={d}/>}</State></>}
+export default Orders;

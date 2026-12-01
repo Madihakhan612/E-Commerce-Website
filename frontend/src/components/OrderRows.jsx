@@ -1,0 +1,3 @@
+import React,{useContext} from 'react';import {Link} from 'react-router-dom';import {ArrowUpRight,Star,ArrowRight,PackageCheck,ShieldCheck,ShoppingBag,Search,UserRound,Menu} from 'lucide-react';import {money,date,useLoad,State} from '../shared.jsx';
+export function OrderRows({items,onSelect}){return items.length?<div className="stack">{items.map(o=><div className="panel line" key={o.id}><span><b>Order #{o.id}</b> · {date(o.created_at)}{o.name&&<> · {o.name}</>}</span><span className="status">{o.status}</span><b>{money(o.total_cents)}</b>{onSelect?<button className="secondary" onClick={()=>onSelect(o.id)}>Details</button>:<Link to={'/orders/'+o.id}>Details <ArrowUpRight size={15}/></Link>}</div>)}</div>:<p>No orders to show.</p>}
+export default OrderRows;

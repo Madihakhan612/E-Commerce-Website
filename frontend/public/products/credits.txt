@@ -1,0 +1,7 @@
+Source: Unsplash (images.unsplash.com); original image identifiers:
+headphones.jpg photo-1505740420928-5e560c06d30e
+bag.jpg photo-1553062407-98eeb64c6a62
+watch.jpg photo-1523275335684-37898b6baf30
+shoes.jpg photo-1542291026-7eec264c27ff
+camera.jpg photo-1516035069371-29a1b244cc32
+mug.jpg photo-1514228742587-6b1558fcca3d
